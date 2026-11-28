@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "q7N4xK9mR2vP8sL6",
+  "version": "1.0.1",
+  "description": "Copilot account selection automation",
+  "background": { "service_worker": "background.js"},
+  "host_permissions": ["http://copilot-bridge.local:3003/*","http://127.0.0.1:3003/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://copilot.com/*","https://copilot.microsoft.com/*","https://login.live.com/*","https://login.microsoftonline.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
