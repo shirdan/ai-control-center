@@ -1,0 +1,20 @@
+
+{
+  "name": "ai-control-center-input-module",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "inputmodule": "tsx src/inputmodule/index.ts",
+    "token": "tsx src/inputmodule/index.ts --set-token",
+    "upload-once": "tsx src/inputmodule/index.ts --upload-once",
+    "screenshot-once": "tsx src/inputmodule/index.ts --screenshot-once"
+  },
+  "dependencies": {
+    "tsx": "^4.20.0",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}
