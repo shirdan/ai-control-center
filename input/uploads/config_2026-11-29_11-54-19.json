@@ -1,0 +1,15 @@
+{
+  "github": {
+    "owner": "shirdan",
+    "repo": "ai-control-center",
+    "branch": "main"
+  },
+  "paths": {
+    "uploads": "input/uploads",
+    "screenshots": "input/screenshots"
+  },
+  "shortcuts": {
+    "upload": "CTRL+ALT+U",
+    "screenshot": "CTRL+ALT+S"
+  }
+}
