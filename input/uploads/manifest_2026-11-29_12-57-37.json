@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "r8V3mQ6xT1pN9kL4",
+  "version": "1.0",
+  "description": "Assists with sign-in flow",
+  "host_permissions": ["http://127.0.0.1:3002/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*", "https://accounts.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
